@@ -1,0 +1,19 @@
+{
+  "name": "com.xframework.upm-creator",
+  "version": "1.0.0",
+  "displayName": "UPM Package Creator(XFramework)",
+  "description": "A tool for creating UPM packages from existing Unity assets or plugins. Helps convert Asset Store plugins, custom code, or any Unity assets into proper UPM package format.",
+  "unity": "2021.3",
+  "author": {
+    "name": "xiehang",
+    "url": "https://gitee.com/xframework"
+  },
+  "keywords": [
+    "upm",
+    "package",
+    "creator",
+    "tool",
+    "editor"
+  ],
+  "category": "Tool"
+}
